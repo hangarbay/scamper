@@ -42,22 +42,22 @@ These are hypotheses for exploration, not validated opportunities. The categorie
 
 ### Circular economy and resource efficiency
 
-1. **Surplus-to-menu exchange** — A local marketplace lets restaurants list safe, surplus ingredients for nearby independent kitchens at a discount. Buyers receive time-limited inventory alerts; sellers reduce disposal costs. *SCAMPER lens: Combine* restaurant purchasing with real-time surplus exchange.
-2. **Reusable packaging subscription for small merchants** — A pooled service supplies branded reusable takeaway containers, manages returns at neighborhood drop points, and charges merchants per completed reuse. *SCAMPER lens: Substitute* disposable packaging with a shared return-and-reuse loop.
-3. **Repairable office equipment as a service** — Small businesses pay a monthly fee for refurbished, modular office devices plus repair, replacement parts, and eventual resale. *SCAMPER lens: Put to another use* refurbished devices and repair capacity as an ongoing service rather than one-time sales.
+1. **Codename: SecondServing** — **Surplus-to-menu exchange:** A local marketplace lets restaurants list safe, surplus ingredients for nearby independent kitchens at a discount. Buyers receive time-limited inventory alerts; sellers reduce disposal costs. *SCAMPER lens: Combine* restaurant purchasing with real-time surplus exchange.
+2. **Codename: LoopLocal** — **Reusable packaging subscription for small merchants:** A pooled service supplies branded reusable takeaway containers, manages returns at neighborhood drop points, and charges merchants per completed reuse. *SCAMPER lens: Substitute* disposable packaging with a shared return-and-reuse loop.
+3. **Codename: RenewDesk** — **Repairable office equipment as a service:** Small businesses pay a monthly fee for refurbished, modular office devices plus repair, replacement parts, and eventual resale. *SCAMPER lens: Put to another use* refurbished devices and repair capacity as an ongoing service rather than one-time sales.
 
 ### Local commerce and small-business operations
 
-4. **Neighborhood pop-up operating kit** — A booking platform bundles short-term retail space with permits guidance, payment tools, insurance options, and local promotion for makers testing a shop idea. *SCAMPER lens: Combine* fragmented launch tasks into one temporary-store offer.
-5. **Shared back-office cooperative** — A membership service pools bookkeeping, payroll setup, purchasing, and compliance support for very small local businesses, with human help for exceptions. *SCAMPER lens: Combine* capabilities each business cannot efficiently staff alone.
-6. **Micro-inventory forecasting for independents** — A lightweight tool turns point-of-sale exports and local event/weather signals into reorder suggestions, designed for shops without data teams. *SCAMPER lens: Adapt* forecasting methods used by larger retailers to small-store constraints.
+4. **Codename: PopUpPilot** — **Neighborhood pop-up operating kit:** A booking platform bundles short-term retail space with permits guidance, payment tools, insurance options, and local promotion for makers testing a shop idea. *SCAMPER lens: Combine* fragmented launch tasks into one temporary-store offer.
+5. **Codename: CommonDesk** — **Shared back-office cooperative:** A membership service pools bookkeeping, payroll setup, purchasing, and compliance support for very small local businesses, with human help for exceptions. *SCAMPER lens: Combine* capabilities each business cannot efficiently staff alone.
+6. **Codename: StockSignal** — **Micro-inventory forecasting for independents:** A lightweight tool turns point-of-sale exports and local event/weather signals into reorder suggestions, designed for shops without data teams. *SCAMPER lens: Adapt* forecasting methods used by larger retailers to small-store constraints.
 
 ### Skills, careers, and access
 
-7. **Skill-swap project marketplace** — Professionals exchange short, scoped work sessions (for example, design help for tax-prep guidance), with scheduling, reputation, and optional cash top-ups. *SCAMPER lens: Reverse* the conventional money-only transaction into reciprocal exchange.
-8. **Returnship project studio** — Employers post paid, short projects that let people returning after a career break demonstrate current skills, with structured mentorship and a path to interviews. *SCAMPER lens: Modify* hiring from credential-first screening to paid, observable work.
+7. **Codename: Tradecraft** — **Skill-swap project marketplace:** Professionals exchange short, scoped work sessions (for example, design help for tax-prep guidance), with scheduling, reputation, and optional cash top-ups. *SCAMPER lens: Reverse* the conventional money-only transaction into reciprocal exchange.
+8. **Codename: ReEntryWorks** — **Returnship project studio:** Employers post paid, short projects that let people returning after a career break demonstrate current skills, with structured mentorship and a path to interviews. *SCAMPER lens: Modify* hiring from credential-first screening to paid, observable work.
 
 ### Health and everyday wellbeing
 
-9. **Caregiver coordination membership** — Families coordinate appointments, medication routines, task assignments, and vetted local services in one shared hub, with a human coordinator available for complex transitions. *SCAMPER lens: Eliminate* the fragmented handoffs that leave one caregiver doing all the coordination.
-10. **Preventive maintenance for home accessibility** — A service assesses homes for older adults or people with mobility needs, then schedules small modifications and routine checks through a trusted local contractor network. *SCAMPER lens: Adapt* preventive maintenance into a proactive accessibility service.
+9. **Codename: CareCircle** — **Caregiver coordination membership:** Families coordinate appointments, medication routines, task assignments, and vetted local services in one shared hub, with a human coordinator available for complex transitions. *SCAMPER lens: Eliminate* the fragmented handoffs that leave one caregiver doing all the coordination.
+10. **Codename: HomeReady** — **Preventive maintenance for home accessibility:** A service assesses homes for older adults or people with mobility needs, then schedules small modifications and routine checks through a trusted local contractor network. *SCAMPER lens: Adapt* preventive maintenance into a proactive accessibility service.
